@@ -47,13 +47,14 @@ your IDao Interface maybe like this:
 	
 `}`
 
-step four:
+## step four:
+
 create  a main method to call it
 
-> public class Test {
-> 	public static void main(String[] args) throws IOException {
-> 				
->          SmartMybatis3Utils.autoCreateMyBatis3MapperFile(CustomerBean.class,CustomerIDao.class,"t_customer","customerId");	
-> 	}
-> }
+`public class TestSmartMybatis3 {`
+	`public static void main(String[] args) throws IOException {`
+
+`SmartMybatis3Utils.autoCreateMyBatis3MapperFile(CustomerBean.class, CustomerIDao.class, "t_customer","customerId");`
+	`}`
+`}`
 
