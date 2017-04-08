@@ -10,7 +10,8 @@ step two:
 
 Create an entity class with Bean,it must end with bean，like CustomerBean.
 
-`public class CustomerBean implements Serializable{
+`
+public class CustomerBean implements Serializable{
 
 	/**
 	 * 
@@ -31,6 +32,7 @@ Create an entity class with Bean,it must end with bean，like CustomerBean.
 	
 }
 `
+
 step three:
 
 Create a IDao Interface,like this：
@@ -50,16 +52,20 @@ Step four:
 
 create a main method to call the method,like this:
 
-`public class Test {
+`
+public class Test {
 	public static void main(String[] args) throws IOException {
 		// TODO Auto-generated method stub	
 		SmartMybatis3Utils.autoCreateMyBatis3MapperFile(CustomerBean.class,CustomerIDao.class,"t_customer","customerId");	
 	}
-}`
+}
+
+`
 
 Execute Result: you will auto create a CustomerMapper.xml file,it is only included three method,add* ,delete*, update*.
 
-`<?xml version="1.0" encoding="UTF-8"?>
+`
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 
 <mapper namespace="test.IDao.CustomerIDao">
