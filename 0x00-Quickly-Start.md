@@ -51,5 +51,7 @@ your IDao Interface maybe like this:
 
 create  a main method to call it
 
-SmartMybatis3Utils.autoCreateMyBatis3MapperFile(CustomerBean.class, CustomerIDao.class, "t_customer","customerId");
+SmartMybatis3Utils.autoCreateMyBatis3MapperFile(CustomerBean.class,
+
+ CustomerIDao.class, "t_customer","customerId");
 
