@@ -39,7 +39,6 @@ call method
 
 if you want to create a IDao interface,please do this:
 
-`    //auto create a IDao file`
     `SmartConstant smartConstant=new SmartConstant();`
 
     `smartConstant.smartModelObject=CustomerBean.class;`
@@ -53,8 +52,6 @@ if you want to create a IDao interface,please do this:
     `SmartMybatis3.autoCreateObjectIDao(smartConstant);`
 
 if you want to create a IService file,please do this:
-
-` //auto create a IService file`
 
     `SmartConstant smartConstant0=new SmartConstant();`
 
@@ -70,8 +67,6 @@ if you want to create a IService file,please do this:
 
 
 if you want to create a *Mapper.xml,please do this:
-
-` //auto create *Mapper.xml`
 
     `SmartConstant smartConstant3=new SmartConstant();`
 
@@ -91,8 +86,6 @@ if you want to create a *Mapper.xml,please do this:
 
 if you want to create a table ,plase do this:
 
-`    //auto create create table SQL Statement`
-
     `SmartConstant smartConstant4=new SmartConstant();`
 
     `smartConstant4.smartModelObject=CustomerBean.class;`
@@ -106,5 +99,3 @@ if you want to create a table ,plase do this:
     `smartConstant4.showFileSwitch=true;//default is true,switch display in a  File or  not display`
 
     `SmartMybatis3.autoCreatTableSQL(smartConstant4);`
-
-
