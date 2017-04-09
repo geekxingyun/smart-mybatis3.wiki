@@ -6,7 +6,7 @@ Welcome to the SmartMybatis3 wiki!
 
 ## step one:
 
-added SmartMybatis3-1.1.0.jar and dom4j-1.6.1.jar to your project .
+added SmartMybatis3-1.1.1.jar and dom4j-1.6.1.jar to your project .
 
 ##  step two:
 
@@ -35,23 +35,50 @@ it must be end with Bean
 ***
 ## step three：
 
-your IDao Interface maybe like this:
+call method
 
-`public interface CustomerIDao {`
-	
-	`void addCustomer(CustomerBean customerBean);`
-	
-	`void deleteCustomerById(Long customerId);`
-	
-	`CustomerBean updateCustomer(CustomerBean customerBean);`
-	
-`}`
+if you want to create a IDao interface,please do this:
 
-## step four:
+`    //auto create a IDao file`
+    `SmartConstant smartConstant=new SmartConstant();`
+    `smartConstant.smartModelObject=CustomerBean.class;`
+    `smartConstant.IDaoPackageName="test.IDao";`
+    `smartConstant.showConsoleSwitch=true;//default is true`
+    `smartConstant.showFileSwitch=true;//default is true`
+    `SmartMybatis3.autoCreateObjectIDao(smartConstant);`
 
-create  a main method to call it
+if you want to create a IService file,please do this:
 
-SmartMybatis3Utils.autoCreateMyBatis3MapperFile(CustomerBean.class,
+`   //auto create a IService file`
+    `SmartConstant smartConstant0=new SmartConstant();`
+    `smartConstant0.smartModelObject=CustomerBean.class;`
+    `smartConstant0.ISERVICE_PACKAGE_NAME="test.IService";`
+    `smartConstant0.showConsoleSwitch=true;//default is true`
+    `smartConstant0.showFileSwitch=true;//default is true`
+    `SmartMybatis3.autoCreateObjectIService(smartConstant0);`
 
- CustomerIDao.class, "t_customer","customerId");
+
+if you want to create a *Mapper.xml,please do this:
+
+`   //auto create *Mapper.xml`
+    `SmartConstant smartConstant3=new SmartConstant();`
+    `smartConstant3.smartModelObject=CustomerBean.class;`
+    `smartConstant3.smartIDaoObject=CustomerIDao.class;`
+    `smartConstant3.t_table_name="t_customer";`
+    `smartConstant3.primarykeyName="customerId";`
+    `smartConstant3.showConsoleSwitch=true;//default is true`
+    `smartConstant3.showFileSwitch=true;//default is true`
+    `SmartMybatis3.autoCreateMyBatis3MapperFile(smartConstant3);	`
+
+if you want to create a table ,plase do this:
+
+`    //auto create create table SQL Statement`
+    `SmartConstant smartConstant4=new SmartConstant();`
+    `smartConstant4.smartModelObject=CustomerBean.class;`
+    `smartConstant4.t_table_name="t_customer";//table name`
+    `smartConstant4.primarykeyName="customerId";//primary key name`
+    `smartConstant4.showConsoleSwitch=true;//default is true,switch display on Console or  not display`
+    `smartConstant4.showFileSwitch=true;//default is true,switch display in a  File or  not display`
+    `SmartMybatis3.autoCreatTableSQL(smartConstant4);`
+
 
