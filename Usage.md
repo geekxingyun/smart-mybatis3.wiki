@@ -45,9 +45,9 @@ if you want to create a IDao interface,please do this:
 
     `smartConstant.IDaoPackageName="test.IDao";`
 
-    `smartConstant.showConsoleSwitch=true;//default is true`
+    `smartConstant.showConsoleSwitch=true;//switch display on Console or  not display`
 
-    `smartConstant.showFileSwitch=true;//default is true`
+    `smartConstant.showFileSwitch=true;//switch display in a  File or  not display`
 
     `SmartMybatis3.autoCreateObjectIDao(smartConstant);`
 
@@ -59,9 +59,9 @@ if you want to create a IService file,please do this:
 
     `smartConstant0.ISERVICE_PACKAGE_NAME="test.IService";`
 
-    `smartConstant0.showConsoleSwitch=true;//default is true`
+    `smartConstant0.showConsoleSwitch=true;//switch display on Console or  not display`
 
-    `smartConstant0.showFileSwitch=true;//default is true`
+    `smartConstant0.showFileSwitch=true;//switch display in a  File or  not display`
 
     `SmartMybatis3.autoCreateObjectIService(smartConstant0);`
 
@@ -78,9 +78,9 @@ if you want to create a *Mapper.xml,please do this:
 
     `smartConstant3.primarykeyName="customerId";`
 
-    `smartConstant3.showConsoleSwitch=true;//default is true`
+    `smartConstant3.showConsoleSwitch=true;//switch display on Console or  not display`
 
-    `smartConstant3.showFileSwitch=true;//default is true`
+    `smartConstant3.showFileSwitch=true;//switch display in a  File or  not display`
 
     `SmartMybatis3.autoCreateMyBatis3MapperFile(smartConstant3);	`
 
@@ -94,8 +94,8 @@ if you want to create a table ,plase do this:
 
     `smartConstant4.primarykeyName="customerId";//primary key name`
 
-    `smartConstant4.showConsoleSwitch=true;//default is true,switch display on Console or  not display`
+    `smartConstant4.showConsoleSwitch=true;//switch display on Console or  not display`
 
-    `smartConstant4.showFileSwitch=true;//default is true,switch display in a  File or  not display`
+    `smartConstant4.showFileSwitch=true;//switch display in a  File or  not display`
 
     `SmartMybatis3.autoCreatTableSQL(smartConstant4);`
