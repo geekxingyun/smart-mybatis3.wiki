@@ -1,4 +1,3 @@
-@[TOC](SmartMyBatis3)
 
 ## 1.[为什么创建?](https://github.com/geekxingyun/SmartMybatis3/wiki/1.%E4%B8%BA%E4%BB%80%E4%B9%88%E5%88%9B%E5%BB%BA%3F)
 
